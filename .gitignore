@@ -9,3 +9,4 @@ solidworks_mcp.log
 dist/
 build/
 *.egg-info/
+.env
